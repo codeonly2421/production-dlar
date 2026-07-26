@@ -104,7 +104,7 @@ export function AppLogo({
                 </span>
               )}
 
-              <span
+              {/* <span
                 className="
                   truncate
                   text-[10px]
@@ -113,7 +113,7 @@ export function AppLogo({
                 "
               >
                 <span className="text-blue-500">Powered by DLAR PH</span>
-              </span>
+              </span> */}
             </div>
           </Link>
         </SidebarMenuButton>

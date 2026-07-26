@@ -24,12 +24,12 @@ export default function Logo({ className, variant = "dark" }: LogoProps) {
       />
 
       <div className="leading-tight">
-        <h1 className={`text-lg font-bold ${titleColor}`}>DLAR Business HUB</h1>
+        <h1 className={`text-lg font-bold ${titleColor}`}>DLAR Business Hub</h1>
 
         <p className={`text-xs ${subtitleColor}`}>
           Business Management and Compliance Platform
         </p>
-        <span className="text-xs text-blue-600 italic">Powered by DLAR PH</span>
+        {/* <span className="text-xs text-blue-600 italic">Powered by DLAR PH</span> */}
       </div>
     </Link>
   );

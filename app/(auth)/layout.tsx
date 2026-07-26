@@ -55,11 +55,6 @@
 
 "use client";
 
-import Image from "next/image";
-import Link from "next/link";
-import { ThemeToggle } from "@/components/theme-toggle";
-import Header from "../(landing)/components/header/header";
-
 export default function AuthLayout({
   children,
 }: {
@@ -67,8 +62,6 @@ export default function AuthLayout({
 }) {
   return (
     <div>
-      <Header />
-
       {/* MAIN CONTENT (NO SCROLL) */}
       <main className="flex flex-1 items-center justify-center px-4 overflow-hidden">
         <div className="w-full flex items-center justify-center">

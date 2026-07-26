@@ -21,10 +21,14 @@ import {
   buildChartData,
 } from "../dashboard-utils";
 
+// type User = {
+//   firstName: string;
+// };
+
 type User = {
   firstName: string;
+  businessName?: string | null;
 };
-
 type Props = {
   user: User;
   sales: DashboardRecord[];
@@ -41,6 +45,10 @@ export default function DashboardClient({
   purchases,
 }: Props) {
   const [range, setRange] = useState<DashboardRange>("7d");
+
+  //user
+
+  const displayName = user.businessName?.trim() || user.firstName.trim();
 
   // Filter records based on selected range
   const filteredSales = useMemo(
@@ -81,9 +89,7 @@ export default function DashboardClient({
     <div className="space-y-6">
       {/* Header */}
       <div>
-        <h1 className="text-2xl font-semibold">
-          Welcome back, {user.firstName}
-        </h1>
+        <h1 className="text-2xl font-semibold">Welcome back, {displayName}</h1>
 
         <p className="text-sm text-muted-foreground">
           Here's your business overview

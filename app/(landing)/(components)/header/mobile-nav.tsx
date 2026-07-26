@@ -68,7 +68,7 @@ export default function MobileNav() {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Message Admin
+                  Contact Admin
                 </a>
               </SheetClose>
             </Button>
@@ -77,7 +77,7 @@ export default function MobileNav() {
              */}
             <SheetClose asChild>
               <Button asChild className="bg-[#004AAD] hover:bg-[#003E91]">
-                <Link href="/login">Login</Link>
+                <Link href="/login">Client Login</Link>
               </Button>
             </SheetClose>
           </div>

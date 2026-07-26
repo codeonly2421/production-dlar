@@ -22,7 +22,7 @@ export default function LogoutButton() {
       }
 
       // 🔥 IMPORTANT
-      router.replace("/login");
+      router.replace("/");
       router.refresh();
     } catch (err) {
       console.error(err);

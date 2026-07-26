@@ -20,7 +20,7 @@ export default function HeroContent() {
           text-[#068F41]
         "
       >
-        Secure Business Document Processing Portal
+        Manage Your Business with Confidence.
       </div>
 
       {/* Heading */}
@@ -35,8 +35,8 @@ export default function HeroContent() {
           lg:text-6xl
         "
       >
-        Manage Your Business
-        <span className="block text-[#004AAD]">Documents in One Place</span>
+        Manage your Business
+        <span className="block text-[#004AAD]">Documents in One Platform </span>
       </h1>
 
       {/* Description */}
@@ -48,11 +48,11 @@ export default function HeroContent() {
           text-slate-600
         "
       >
-        DLAR Portal is a secure online platform that helps businesses submit,
-        monitor, and organize important documents with ease. Access your
-        dashboard anytime to track requests, receive updates, download files,
-        and communicate directly with our team from a single, centralized
-        workspace.
+        DLAR Business Hub is a secure business management platform that helps
+        you organize business records, manage compliance, and access important
+        documents from one centralized workspace. Stay connected, keep your
+        records organized, and manage your business with confidence—anytime,
+        anywhere.
       </p>
 
       <HeroActions />

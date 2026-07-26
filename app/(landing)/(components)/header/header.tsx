@@ -43,12 +43,12 @@ export default function Header() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Message Admin
+              Contact Admin
             </a>
           </Button>
 
           <Button className="bg-[#004AAD] hover:bg-[#003E91]">
-            <Link href="/login">Login</Link>
+            <Link href="/login">Client Login</Link>
           </Button>
         </div>
 

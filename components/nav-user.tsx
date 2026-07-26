@@ -94,7 +94,7 @@ export function NavUser({ user }: { user: User }) {
                 className="text-red-500"
                 onClick={async () => {
                   await fetch("/api/auth/logout", { method: "POST" });
-                  window.location.href = "/login";
+                  window.location.href = "/";
                 }}
               >
                 <LogOutIcon className="mr-2 h-4 w-4" />

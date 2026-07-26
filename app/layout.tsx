@@ -49,6 +49,8 @@ import "./globals.css";
 import { cn } from "@/lib/utils";
 import { Toaster } from "@/components/ui/sonner";
 import { ThemeProvider } from "next-themes";
+import Header from "./(landing)/(components)/header/header";
+import Footer from "./(landing)/(components)/footer/footer";
 export const dynamic = "force-dynamic";
 const inter = Inter({
   subsets: ["latin"],
@@ -69,7 +71,9 @@ export default function RootLayout({
   return (
     <html lang="en" className={cn("h-full antialiased", inter.variable)}>
       <body className="min-h-full flex flex-col font-sans">
+        <Header />
         {children}
+        <Footer />
 
         <Toaster richColors position="top-right" />
       </body>

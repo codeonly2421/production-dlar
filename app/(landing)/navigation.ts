@@ -3,14 +3,14 @@ import type { NavigationItem } from "./types";
 export const navigation: NavigationItem[] = [
   {
     title: "About",
-    href: "#about",
+    href: "/about",
   },
   {
     title: "Services",
-    href: "#services",
+    href: "/services",
   },
   {
     title: "Contact",
-    href: "#contact",
+    href: "/contact",
   },
 ];

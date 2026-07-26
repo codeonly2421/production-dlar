@@ -8,8 +8,9 @@ export default function FooterBrand() {
       <Logo variant="light" />
 
       <p className="mt-6 text-sm leading-7 text-slate-400">
-        Helping businesses securely submit, manage, and monitor important
-        business documents through one centralized online portal.
+        Helping businesses securely organize, manage, and access essential
+        business records, compliance information, and important documents
+        through one centralized platform.
       </p>
     </div>
   );

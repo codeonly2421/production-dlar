@@ -17,7 +17,7 @@ export default function HeroActions() {
           hover:bg-[#003E91]
         "
       >
-        <Link href="/login">Login to Portal</Link>
+        <Link href="/login">Client Login</Link>
       </Button>
 
       <Button

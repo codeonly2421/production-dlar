@@ -36,7 +36,7 @@ import { NavUser } from "@/components/nav-user";
 /* ================= DATA ================= */
 const data = {
   app: {
-    name: "DLAR Business HUB",
+    name: "DLAR Business Hub",
     logo: (
       <img
         src="/dlar-logo.png"
@@ -44,7 +44,7 @@ const data = {
         className="size-full rounded-sm object-cover"
       />
     ),
-    subtitle: "Business Management System",
+    subtitle: "Business Management Platform",
     href: "/dashboard",
   },
 
