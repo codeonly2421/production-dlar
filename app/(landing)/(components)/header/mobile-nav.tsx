@@ -40,15 +40,17 @@ export default function MobileNav() {
           <Logo />
 
           <div className="mt-10 flex flex-col gap-2">
-            {navigation.map((item) => (
-              <Link
-                key={item.href}
-                href={item.href}
-                className="rounded-lg px-4 py-3 text-base font-medium transition-colors hover:bg-slate-100"
-              >
-                {item.title}
-              </Link>
-            ))}
+            <SheetClose>
+              {navigation.map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="rounded-lg px-4 py-3 text-base font-medium transition-colors hover:bg-slate-100"
+                >
+                  {item.title}
+                </Link>
+              ))}
+            </SheetClose>
           </div>
 
           <div className="mt-10 flex flex-col gap-3">
