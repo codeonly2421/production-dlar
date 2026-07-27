@@ -16,7 +16,7 @@ export const COMPANY = {
   description:
     "Helping businesses securely submit, manage, and track important documents through one centralized online portal.",
 
-  email: "dlarconsultancy2024@gmail.com",
+  email: "services@dlar-system.com",
 
   messenger: "https://m.me/jayvon420",
 

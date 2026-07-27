@@ -8,7 +8,7 @@ export default function AboutImage() {
 
       <div className="relative overflow-hidden rounded-3xl border border-slate-200 bg-slate-100 shadow-xl">
         <Image
-          src="/about-placeholder.jpg"
+          src="/hero-about.png"
           alt="About DLAR Business Hub"
           width={700}
           height={800}

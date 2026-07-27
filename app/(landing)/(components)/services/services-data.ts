@@ -14,7 +14,7 @@ export const services: Service[] = [
     title: "Business Registration & Business Compliance",
     description:
       "Launch your business with confidence through professional registration and government compliance assistance. We simplify every step of the registration process so you can focus on growing your business.",
-    image: "/services/business-registration.jpg",
+    image: "/services/business-registration.png",
     imageAlt: "Business Registration",
     imageLeft: true,
     items: [
@@ -32,7 +32,7 @@ export const services: Service[] = [
     title: "Accounting & Bookkeeping Services",
     description:
       "Maintain accurate financial records through organized bookkeeping and accounting support tailored for businesses of all sizes.",
-    image: "/services/accounting.jpg",
+    image: "/services/accounting.png",
     imageAlt: "Accounting",
     imageLeft: false,
     items: [
@@ -50,7 +50,7 @@ export const services: Service[] = [
     title: "Tax Compliance & BIR Services",
     description:
       "Stay compliant with Philippine tax regulations through timely filing, professional preparation, and reliable advisory services.",
-    image: "/services/tax.jpg",
+    image: "/services/tax-compliance.png",
     imageAlt: "Tax Compliance",
     imageLeft: true,
     items: [
@@ -68,7 +68,7 @@ export const services: Service[] = [
     title: "HR Outsourcing & Employer Compliance",
     description:
       "Focus on growing your business while we handle payroll administration, government compliance, and HR documentation.",
-    image: "/services/hr.jpg",
+    image: "/services/hr-outsourcing.png",
     imageAlt: "HR Outsourcing",
     imageLeft: false,
     items: [
@@ -86,7 +86,7 @@ export const services: Service[] = [
     title: "Land Titling & Property Documentation",
     description:
       "Professional assistance for buyers, sellers, landowners, heirs, and developers throughout every stage of property documentation.",
-    image: "/services/land.jpg",
+    image: "/services/land-title.png",
     imageAlt: "Land Titling",
     imageLeft: true,
     items: [
@@ -104,7 +104,7 @@ export const services: Service[] = [
     title: "Right-of-Way & Landowner Coordination",
     description:
       "Professional coordination services for infrastructure projects, negotiations, documentation, and property acquisition.",
-    image: "/services/right-of-way.jpg",
+    image: "/services/right-of-way.png",
     imageAlt: "Right of Way",
     imageLeft: false,
     items: [
@@ -122,7 +122,7 @@ export const services: Service[] = [
     title: "Tax Incentive Registration",
     description:
       "Helping businesses access available government incentive programs through professional processing and compliance assistance.",
-    image: "/services/incentives.jpg",
+    image: "/services/tax-incentive.png",
     imageAlt: "Tax Incentives",
     imageLeft: true,
     items: [
@@ -138,7 +138,7 @@ export const services: Service[] = [
     title: "DLAR Business Hub",
     description:
       "A secure cloud-based business management platform that centralizes accounting, compliance, business records, and document storage.",
-    image: "/services/business-hub.jpg",
+    image: "/services/dlar-businesshub.png",
     imageAlt: "DLAR Business Hub",
     imageLeft: false,
     items: [
