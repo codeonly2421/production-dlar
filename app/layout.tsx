@@ -71,9 +71,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={cn("h-full antialiased", inter.variable)}>
       <body className="min-h-full flex flex-col font-sans">
-        <Header />
         {children}
-        <Footer />
 
         <Toaster richColors position="top-right" />
       </body>
