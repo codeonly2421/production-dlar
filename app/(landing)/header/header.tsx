@@ -7,7 +7,7 @@ import Logo from "../ui/logo";
 
 import DesktopNav from "./desktop-nav";
 import MobileNav from "./mobile-nav";
-import { COMPANY } from "../../constants";
+import { COMPANY } from "../constants";
 
 export default function Header() {
   return (

@@ -1,6 +1,6 @@
 import Logo from "../ui/logo";
 
-import { COMPANY } from "../../constants";
+import { COMPANY } from "../constants";
 
 export default function FooterBrand() {
   return (

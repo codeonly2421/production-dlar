@@ -1,6 +1,8 @@
-import Footer from "./(landing)/(components)/footer/footer";
-import Header from "./(landing)/(components)/header/header";
-import Hero from "./(landing)/(components)/hero/hero";
+import Footer from "./(landing)/footer/footer";
+import Header from "./(landing)/header/header";
+import Hero from "./(landing)/hero/hero";
+import SummaryAbout from "./(landing)/summary-about/summary-about";
+import SummaryServices from "./(landing)/summary-services/summary-services";
 
 export default function HomePage() {
   return (
@@ -8,6 +10,8 @@ export default function HomePage() {
       <Header />
       <main>
         <Hero />
+        <SummaryAbout />
+        <SummaryServices />
       </main>
       <Footer />
     </>

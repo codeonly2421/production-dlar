@@ -2,7 +2,7 @@ import { Mail, Phone, MapPin, MessageCircle } from "lucide-react";
 
 import ContactAdmin from "../ui/contact-admin";
 
-import { COMPANY } from "../../constants";
+import { COMPANY } from "../constants";
 
 export default function FooterContact() {
   return (

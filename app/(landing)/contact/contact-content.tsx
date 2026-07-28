@@ -21,9 +21,9 @@ export default function ContactContent() {
           lg:space-y-24
         "
       >
+        <ContactForm />
         <ContactDetails />
 
-        <ContactForm />
         {/*
         <ContactMap /> */}
 

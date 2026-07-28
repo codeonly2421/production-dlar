@@ -1,7 +1,7 @@
 "use client";
 
-import Header from "../(landing)/(components)/header/header";
-import Footer from "../(landing)/(components)/footer/footer";
+import Header from "../(landing)/header/header";
+import Footer from "../(landing)/footer/footer";
 
 export default function AuthLayout({
   children,

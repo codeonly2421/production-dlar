@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-import { navigation } from "../../navigation";
+import { navigation } from "../navigation";
 
 export default function DesktopNav() {
   return (

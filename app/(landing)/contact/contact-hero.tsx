@@ -5,7 +5,7 @@ import { ArrowRight } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 
-import { COMPANY } from "../../constants";
+import { COMPANY } from "../constants";
 
 export default function ContactHero() {
   return (

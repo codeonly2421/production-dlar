@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Button } from "@/components/ui/button";
 
 import ContactAdmin from "../ui/contact-admin";
-import { COMPANY } from "../../constants";
+import { COMPANY } from "../constants";
 
 export default function HeroActions() {
   return (

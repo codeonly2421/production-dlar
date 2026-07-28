@@ -18,8 +18,8 @@ import { Button } from "@/components/ui/button";
 
 import Logo from "../ui/logo";
 
-import { navigation } from "../../navigation";
-import { COMPANY } from "../../constants";
+import { navigation } from "../navigation";
+import { COMPANY } from "../constants";
 
 export default function MobileNav() {
   return (

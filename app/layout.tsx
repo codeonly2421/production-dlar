@@ -49,8 +49,8 @@ import "./globals.css";
 import { cn } from "@/lib/utils";
 import { Toaster } from "@/components/ui/sonner";
 import { ThemeProvider } from "next-themes";
-import Header from "./(landing)/(components)/header/header";
-import Footer from "./(landing)/(components)/footer/footer";
+import Header from "./(landing)/header/header";
+import Footer from "./(landing)/footer/footer";
 export const dynamic = "force-dynamic";
 const inter = Inter({
   subsets: ["latin"],
