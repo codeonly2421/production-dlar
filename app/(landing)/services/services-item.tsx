@@ -11,6 +11,7 @@ interface ServicesItemProps {
 export default function ServicesItem({ service }: ServicesItemProps) {
   return (
     <section
+      id="services"
       className={`
         grid
         items-center
