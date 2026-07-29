@@ -158,7 +158,7 @@ export default function LoginClient() {
       <div className="mt-8 text-center text-sm text-muted-foreground">
         Need help signing in?{" "}
         <a
-          href="https://m.me/jayvon420"
+          href="https://www.facebook.com/Dlar.consultation"
           target="_blank"
           rel="noopener noreferrer"
           className="font-medium text-[#004AAD] transition-colors hover:text-[#003E91] hover:underline"
