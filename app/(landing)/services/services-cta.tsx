@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-import { Phone } from "lucide-react";
+import { ArrowRight, Phone } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 
@@ -12,7 +12,7 @@ export default function ServicesCTA() {
           relative
           overflow-hidden
           rounded-2xl
-          bg-linear-to-r
+          bg-gradient-to-r
           from-[#004AAD]
           to-[#068F41]
           px-5
