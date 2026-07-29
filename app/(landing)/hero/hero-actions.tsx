@@ -62,14 +62,19 @@ export default function HeroActions() {
         asChild
         variant="outline"
         className="
-          px-8
-          border-[#068F41]
-          text-[#068F41]
-          hover:bg-[#068F41]
-          hover:text-white
-        "
+    border-[#068F41]
+    text-[#068F41]
+    hover:bg-[#068F41]
+    hover:text-white
+  "
       >
-        <Link href="/contact">Contact Admin</Link>
+        <a
+          href="https://www.facebook.com/Dlar.consultation"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Contact Admin
+        </a>
       </Button>
     </div>
   );
