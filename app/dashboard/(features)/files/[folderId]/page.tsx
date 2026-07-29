@@ -88,7 +88,7 @@ export default async function FolderPage({
       <div>
         <h1 className="text-3xl font-bold">{folder.name}</h1>
 
-        <p className="text-muted-foreground mt-1">Folder contents</p>
+        {/* <p className="text-muted-foreground mt-1">Folder contents</p> */}
       </div>
 
       {/* BREADCRUMB */}
