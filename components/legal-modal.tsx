@@ -26,8 +26,8 @@ export function LegalModal({
       {/* MODAL */}
       <DialogContent
         className="
-          !max-w-6xl
-          !w-[95vw]
+          max-w-6xl!
+          w-[95vw]!
           h-[85vh]
           p-0
           overflow-hidden

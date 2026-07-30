@@ -20,17 +20,20 @@ model User {
   createdAt    DateTime @default(now())
   legacyId     Int?     @unique
 
-  expenses Expense[]
+  expenses  Expense[]
   files     FileUpload[]
   folders   Folder[]
   payrolls  Payroll[]
   purchases Purchase[]
   sales     Sale[]
 
-  feedbacks           Feedback[]
-  feedbackPreference  FeedbackPreference?
+  feedbacks          Feedback[]
+  feedbackPreference FeedbackPreference?
 
   passwordResetTokens PasswordResetToken[]
+
+  announcementsCreated Announcement[] @relation("CreatedAnnouncements")
+  notifications        Notification[]
 }
 
 enum Role {
@@ -150,22 +153,20 @@ model FileUpload {
   @@index([userId])
 }
 
-
 model PasswordResetToken {
-  id         String   @id @default(cuid())
+  id String @id @default(cuid())
 
-  token      String   @unique
+  token String @unique
 
-  expiresAt  DateTime
+  expiresAt DateTime
 
-  createdAt  DateTime @default(now())
+  createdAt DateTime @default(now())
 
-  userId     String
-  user       User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
 
   @@index([userId])
 }
-
 
 model Feedback {
   id String @id @default(cuid())
@@ -181,7 +182,7 @@ model Feedback {
   createdAt DateTime @default(now())
 
   userId String
-  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
 
   @@index([userId])
   @@index([category])
@@ -201,15 +202,65 @@ enum FeedbackCategory {
   OTHER
 }
 
-
 model FeedbackPreference {
   id String @id @default(cuid())
 
   dontShowAgain Boolean @default(false)
 
   userId String @unique
-  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
 
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
+}
+
+enum AnnouncementType {
+  GENERAL
+  BILLING
+  SYSTEM
+  REPORT
+  FEATURE
+  MAINTENANCE
+}
+
+model Announcement {
+  id String @id @default(cuid())
+
+  title   String
+  message String
+
+  type AnnouncementType
+
+  actionUrl String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  createdById String
+  createdBy   User   @relation("CreatedAnnouncements", fields: [createdById], references: [id], onDelete: Cascade)
+
+  notifications Notification[]
+
+  @@index([type])
+  @@index([createdAt])
+}
+
+model Notification {
+  id String @id @default(cuid())
+
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  announcementId String
+  announcement   Announcement @relation(fields: [announcementId], references: [id], onDelete: Cascade)
+
+  isRead Boolean @default(false)
+
+  readAt DateTime?
+
+  createdAt DateTime @default(now())
+
+  @@index([userId])
+  @@index([announcementId])
+  @@index([isRead])
 }

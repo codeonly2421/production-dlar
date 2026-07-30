@@ -187,7 +187,7 @@ export default function ContactForm() {
               w-full
               object-cover
               sm:h-96
-              lg:h-[620px]
+              lg:h-155
             "
           />
         </div>

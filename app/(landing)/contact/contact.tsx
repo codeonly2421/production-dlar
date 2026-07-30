@@ -4,7 +4,7 @@ import ContactContent from "./contact-content";
 
 export default function Contact() {
   return (
-    <main className="relative overflow-hidden bg-gradient-to-b from-slate-50 via-white to-white">
+    <main className="relative overflow-hidden bg-linear-to-b from-slate-50 via-white to-white">
       {/* Background Blur */}
       <div className="absolute left-0 top-0 h-72 w-72 rounded-full bg-[#004AAD]/10 blur-3xl" />
 

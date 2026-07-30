@@ -28,7 +28,7 @@ export default function ServicesImage({ src, alt }: ServicesImageProps) {
 
             sm:h-72
             md:h-80
-            lg:h-[430px]
+            lg:h-107.5
           "
         />
       </div>

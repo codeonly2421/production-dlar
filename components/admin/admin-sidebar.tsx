@@ -29,6 +29,7 @@ import {
   UserCog,
   ChevronsUpDown,
   ChevronsUpDownIcon,
+  MessageSquare,
 } from "lucide-react";
 
 import {
@@ -73,6 +74,11 @@ const data = {
       title: "Uploads",
       url: "/admin/uploads",
       icon: <Upload />,
+    },
+    {
+      title: "Feedback",
+      url: "/admin/feedback",
+      icon: <MessageSquare />,
     },
   ],
 };

@@ -14,7 +14,7 @@ export default function ContactCTA() {
           relative
           overflow-hidden
           rounded-3xl
-          bg-gradient-to-r
+          bg-linear-to-r
           from-[#004AAD]
           to-[#068F41]
           px-6
