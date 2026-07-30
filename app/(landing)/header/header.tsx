@@ -27,7 +27,7 @@ export default function Header() {
         <DesktopNav />
 
         <div className="hidden items-center gap-3 lg:flex">
-          <Button
+          {/* <Button
             asChild
             variant="outline"
             className="
@@ -44,8 +44,19 @@ export default function Header() {
             >
               Contact Admin
             </a>
+          </Button> */}
+          <Button
+            asChild
+            variant="outline"
+            className="
+    border-[#068F41]
+    text-[#068F41]
+    hover:bg-[#068F41]
+    hover:text-white
+  "
+          >
+            <Link href="/contact">Contact Admin</Link>
           </Button>
-
           <Button asChild className="bg-[#004AAD] hover:bg-[#003E91]">
             <Link href="/login">Client Login</Link>
           </Button>

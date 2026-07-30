@@ -143,7 +143,7 @@ export default function MobileNav() {
 
           <div className="mt-10 flex flex-col gap-3">
             <SheetClose asChild>
-              <Button
+              {/* <Button
                 asChild
                 variant="outline"
                 className="
@@ -160,6 +160,18 @@ export default function MobileNav() {
                 >
                   Contact Admin
                 </a>
+              </Button> */}
+              <Button
+                asChild
+                variant="outline"
+                className="
+    border-[#068F41]
+    text-[#068F41]
+    hover:bg-[#068F41]
+    hover:text-white
+  "
+              >
+                <Link href="/contact">Contact Admin</Link>
               </Button>
             </SheetClose>
 

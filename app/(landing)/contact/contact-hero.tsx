@@ -134,7 +134,7 @@ export default function ContactHero() {
             bg-slate-100
             shadow-xl
 
-            aspect-5/6
+           aspect-[5/6]
             w-full
             max-w-xl
             mx-auto
