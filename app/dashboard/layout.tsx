@@ -19,6 +19,7 @@ import { ThemeToggle } from "@/components/theme-toggle"; // ✅ ADD THIS
 import { ThemeProvider } from "@/components/theme-providers";
 import { House } from "lucide-react";
 export const dynamic = "force-dynamic";
+import FeedbackProvider from "./(features)/feedback/components/feedback-provider";
 
 export default async function DashboardLayout({
   children,
@@ -64,6 +65,9 @@ export default async function DashboardLayout({
 
             <div className="flex flex-1 flex-col p-4">
               {children}
+
+              <FeedbackProvider />
+
               <Toaster richColors position="top-right" />
             </div>
           </SidebarInset>

@@ -8,24 +8,27 @@ datasource db {
 }
 
 model User {
-  id           String       @id @default(cuid())
+  id           String   @id @default(cuid())
   businessName String
   firstName    String
   lastName     String
-  username     String       @unique
-  email        String       @unique
+  username     String   @unique
+  email        String   @unique
   password     String
-  role         Role         @default(USER)
-  isActive     Boolean      @default(true)
-  createdAt    DateTime     @default(now())
-  legacyId     Int?         @unique
+  role         Role     @default(USER)
+  isActive     Boolean  @default(true)
+  createdAt    DateTime @default(now())
+  legacyId     Int?     @unique
 
-  expenses     Expense[]
-  files        FileUpload[]
-  folders      Folder[]
-  payrolls     Payroll[]
-  purchases    Purchase[]
-  sales        Sale[]
+  expenses Expense[]
+  files     FileUpload[]
+  folders   Folder[]
+  payrolls  Payroll[]
+  purchases Purchase[]
+  sales     Sale[]
+
+  feedbacks           Feedback[]
+  feedbackPreference  FeedbackPreference?
 
   passwordResetTokens PasswordResetToken[]
 }
@@ -161,4 +164,52 @@ model PasswordResetToken {
   user       User @relation(fields: [userId], references: [id], onDelete: Cascade)
 
   @@index([userId])
+}
+
+
+model Feedback {
+  id String @id @default(cuid())
+
+  rating Int
+
+  recommendation Boolean
+
+  category FeedbackCategory
+
+  comment String?
+
+  createdAt DateTime @default(now())
+
+  userId String
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([category])
+  @@index([createdAt])
+}
+
+enum FeedbackCategory {
+  DASHBOARD
+  SALES
+  EXPENSES
+  PURCHASES
+  PAYROLL
+  FILE_MANAGEMENT
+  REPORTS
+  PERFORMANCE
+  USER_INTERFACE
+  OTHER
+}
+
+
+model FeedbackPreference {
+  id String @id @default(cuid())
+
+  dontShowAgain Boolean @default(false)
+
+  userId String @unique
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
 }
