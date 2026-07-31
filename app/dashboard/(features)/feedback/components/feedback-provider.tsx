@@ -8,7 +8,7 @@ import FeedbackModal from "./feedback-modal";
 
 const FEEDBACK_SESSION_KEY = "dlar-feedback-shown";
 
-30 minutes active time
+// 30 minutes active time
 const REQUIRED_ACTIVE_SECONDS = 30 * 60;
 
 // Testing: 5 seconds active time
