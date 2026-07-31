@@ -46,6 +46,49 @@ import {
 import { EditProfileDialog } from "@/app/admin/(features)/settings/edit-profile-dialog";
 import { ChangePasswordDialog } from "@/app/admin/(features)/settings/change-password-dialog";
 
+// const data = {
+//   app: {
+//     name: "Admin Panel",
+//     logo: (
+//       <img
+//         src="/dlar.jpg"
+//         alt="Logo"
+//         className="size-full rounded-sm object-cover"
+//       />
+//     ),
+//     subtitle: "System Control",
+//     href: "/admin",
+//   },
+
+//   navMain: [
+//     {
+//       title: "Dashboard",
+//       url: "/admin",
+//       icon: <LayoutDashboard />,
+//     },
+//     {
+//       title: "Users",
+//       url: "/admin/users",
+//       icon: <Users />,
+//     },
+//     {
+//       title: "Uploads",
+//       url: "/admin/uploads",
+//       icon: <Upload />,
+//     },
+//     {
+//       title: "Feedback",
+//       url: "/admin/feedback",
+//       icon: <MessageSquare />,
+//     },
+//     {
+//       title: "Announcements",
+//       url: "/admin/announcements",
+//       icon: <Megaphone />,
+//     },
+//   ],
+// };
+
 const data = {
   app: {
     name: "Admin Panel",
@@ -60,12 +103,15 @@ const data = {
     href: "/admin",
   },
 
-  navMain: [
+  overview: [
     {
       title: "Dashboard",
       url: "/admin",
       icon: <LayoutDashboard />,
     },
+  ],
+
+  management: [
     {
       title: "Users",
       url: "/admin/users",
@@ -76,19 +122,28 @@ const data = {
       url: "/admin/uploads",
       icon: <Upload />,
     },
-    {
-      title: "Feedback",
-      url: "/admin/feedback",
-      icon: <MessageSquare />,
-    },
+  ],
+
+  communication: [
     {
       title: "Announcements",
       url: "/admin/announcements",
       icon: <Megaphone />,
     },
+    {
+      title: "Feedback",
+      url: "/admin/feedback",
+      icon: <MessageSquare />,
+    },
+
+    // Future
+    // {
+    //   title: "Messages",
+    //   url: "/admin/messages",
+    //   icon: <MessageCircle />,
+    // },
   ],
 };
-
 export function AdminSidebar({
   user,
   ...props
@@ -126,8 +181,15 @@ export function AdminSidebar({
         </SidebarHeader>
 
         {/* MAIN NAVIGATION */}
-        <SidebarContent>
+        {/* <SidebarContent>
           <AdminNavMain items={data.navMain} />
+        </SidebarContent> */}
+        <SidebarContent>
+          <AdminNavMain label="Overview" items={data.overview} />
+
+          <AdminNavMain label="Management" items={data.management} />
+
+          <AdminNavMain label="Communication" items={data.communication} />
         </SidebarContent>
 
         {/* FOOTER */}
