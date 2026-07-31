@@ -67,19 +67,20 @@ export default function NotificationDropdown({
           p-0
         "
       > */}
-
       <DropdownMenuContent
-        align="center"
+        align="end"
         sideOffset={8}
         className="
-    w-[calc(100vw-2rem)]
-    max-w-[410px]
+    w-[360px]
+    sm:w-[390px]
+    md:w-[410px]
+    max-w-[calc(100vw-2rem)]
     overflow-hidden
     rounded-xl
     p-0
 
-    sm:w-[390px]
-    md:w-[410px]
+    data-[side=bottom]:translate-x-1/2
+    sm:data-[side=bottom]:translate-x-0
   "
       >
         <div className="border-b px-4 py-3">
