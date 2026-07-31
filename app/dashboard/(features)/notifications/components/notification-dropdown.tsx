@@ -57,9 +57,9 @@ export default function NotificationDropdown({
         align="end"
         sideOffset={8}
         className="
-    w-[320px]
-    sm:w-[360px]
-    md:w-[410px]
+   w-[300px]
+sm:w-[360px]
+md:w-[410px]
     max-w-[calc(100vw-1rem)]
     overflow-hidden
     rounded-xl
