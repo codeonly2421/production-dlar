@@ -43,7 +43,7 @@ export default function AnnouncementDetail({
       </div>
 
       {/* BACK BUTTON */}
-      <div className="py-4">
+      <div className="mt-6">
         <Button asChild variant="outline">
           <Link href="/admin/announcements">
             <ArrowLeft className="mr-2 size-4" />
