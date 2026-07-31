@@ -214,15 +214,6 @@ model FeedbackPreference {
   updatedAt DateTime @updatedAt
 }
 
-enum AnnouncementType {
-  GENERAL
-  BILLING
-  SYSTEM
-  REPORT
-  FEATURE
-  MAINTENANCE
-}
-
 model Announcement {
   id String @id @default(cuid())
 
@@ -230,6 +221,8 @@ model Announcement {
   message String
 
   type AnnouncementType
+
+  audience AnnouncementAudience @default(ALL_USERS)
 
   actionUrl String?
 
@@ -263,4 +256,18 @@ model Notification {
   @@index([userId])
   @@index([announcementId])
   @@index([isRead])
+}
+
+enum AnnouncementType {
+  GENERAL
+  BILLING
+  SYSTEM
+  REPORT
+  FEATURE
+  MAINTENANCE
+}
+
+enum AnnouncementAudience {
+  ALL_USERS
+  SELECTED_USERS
 }

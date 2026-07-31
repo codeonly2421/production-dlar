@@ -30,6 +30,7 @@ import {
   ChevronsUpDown,
   ChevronsUpDownIcon,
   MessageSquare,
+  Megaphone,
 } from "lucide-react";
 
 import {
@@ -79,6 +80,11 @@ const data = {
       title: "Feedback",
       url: "/admin/feedback",
       icon: <MessageSquare />,
+    },
+    {
+      title: "Announcements",
+      url: "/admin/announcements",
+      icon: <Megaphone />,
     },
   ],
 };

@@ -1,3 +1,89 @@
+// import { AppSidebar } from "@/components/app-sidebar";
+// import {
+//   Breadcrumb,
+//   BreadcrumbItem,
+//   BreadcrumbLink,
+//   BreadcrumbList,
+// } from "@/components/ui/breadcrumb";
+// import { Separator } from "@/components/ui/separator";
+// import {
+//   SidebarInset,
+//   SidebarProvider,
+//   SidebarTrigger,
+// } from "@/components/ui/sidebar";
+// import { Toaster } from "@/components/ui/sonner";
+// import { TooltipProvider } from "@/components/ui/tooltip";
+// import { getCurrentUser } from "@/lib/auth";
+
+// import { ThemeToggle } from "@/components/theme-toggle"; // ✅ ADD THIS
+// import { ThemeProvider } from "@/components/theme-providers";
+// import { House } from "lucide-react";
+// export const dynamic = "force-dynamic";
+// import FeedbackProvider from "./(features)/feedback/components/feedback-provider";
+
+// import NotificationBell from "./(features)/notifications/components/notification-bell";
+
+// export default async function DashboardLayout({
+//   children,
+// }: {
+//   children: React.ReactNode;
+// }) {
+//   const user = await getCurrentUser();
+
+//   return (
+//     <ThemeProvider
+//       attribute="class"
+//       defaultTheme="system"
+//       enableSystem
+//       disableTransitionOnChange
+//     >
+//       <TooltipProvider>
+//         <SidebarProvider>
+//           <AppSidebar user={user} />
+
+//           <SidebarInset>
+//             <header className="flex h-16 items-center gap-2">
+//               <div className="flex items-center gap-2 px-4">
+//                 <SidebarTrigger className="-ml-1" />
+
+//                 <Separator orientation="vertical" className="mr-2 h-4" />
+
+//                 <Breadcrumb>
+//                   <BreadcrumbList>
+//                     <BreadcrumbItem>
+//                       <BreadcrumbLink href="/dashboard">
+//                         {/* Welcome {user?.businessName ?? "Your Company"} */}
+//                         DASHBOARD
+//                       </BreadcrumbLink>
+//                     </BreadcrumbItem>
+//                   </BreadcrumbList>
+//                 </Breadcrumb>
+//               </div>
+
+//               {/* <div className="flex items-center gap-2 px-4">
+//                 <ThemeToggle />
+//               </div> */}
+//               <div className="ml-auto flex items-center gap-2 px-4">
+//                 <NotificationBell />
+
+//                 <ThemeToggle />
+//               </div>
+//             </header>
+
+//             <div className="flex flex-1 flex-col p-4">
+//               {children}
+
+//               <FeedbackProvider />
+
+//               <Toaster richColors position="top-right" />
+//             </div>
+//           </SidebarInset>
+//         </SidebarProvider>
+//       </TooltipProvider>
+//     </ThemeProvider>
+//   );
+// }
+
 import { AppSidebar } from "@/components/app-sidebar";
 import {
   Breadcrumb,
@@ -15,11 +101,13 @@ import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { getCurrentUser } from "@/lib/auth";
 
-import { ThemeToggle } from "@/components/theme-toggle"; // ✅ ADD THIS
+import { ThemeToggle } from "@/components/theme-toggle";
 import { ThemeProvider } from "@/components/theme-providers";
-import { House } from "lucide-react";
-export const dynamic = "force-dynamic";
 import FeedbackProvider from "./(features)/feedback/components/feedback-provider";
+
+import NotificationBell from "./(features)/notifications/components/notification-bell";
+
+export const dynamic = "force-dynamic";
 
 export default async function DashboardLayout({
   children,
@@ -39,8 +127,8 @@ export default async function DashboardLayout({
         <SidebarProvider>
           <AppSidebar user={user} />
 
-          <SidebarInset>
-            <header className="flex h-16 items-center gap-2">
+          <SidebarInset className="min-w-0">
+            <header className="flex h-16 shrink-0 items-center gap-2">
               <div className="flex items-center gap-2 px-4">
                 <SidebarTrigger className="-ml-1" />
 
@@ -50,7 +138,6 @@ export default async function DashboardLayout({
                   <BreadcrumbList>
                     <BreadcrumbItem>
                       <BreadcrumbLink href="/dashboard">
-                        {/* Welcome {user?.businessName ?? "Your Company"} */}
                         DASHBOARD
                       </BreadcrumbLink>
                     </BreadcrumbItem>
@@ -58,12 +145,23 @@ export default async function DashboardLayout({
                 </Breadcrumb>
               </div>
 
-              <div className="flex items-center gap-2 px-4">
+              <div className="ml-auto flex items-center gap-2 px-4">
+                <NotificationBell />
+
                 <ThemeToggle />
               </div>
             </header>
 
-            <div className="flex flex-1 flex-col p-4">
+            <div
+              className="
+                flex
+                min-w-0
+                flex-1
+                flex-col
+                overflow-x-hidden
+                p-4
+              "
+            >
               {children}
 
               <FeedbackProvider />

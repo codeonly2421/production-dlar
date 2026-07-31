@@ -148,3 +148,10 @@ createdAt DateTime @default(now())
 @@index([announcementId])
 @@index([isRead])
 }
+
+// adding this also to target user
+
+enum AnnouncementAudience {
+ALL_USERS
+SELECTED_USERS
+}

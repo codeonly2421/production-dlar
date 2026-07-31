@@ -18,6 +18,8 @@ import { getCurrentUser } from "@/lib/auth";
 import { redirect } from "next/navigation";
 export const dynamic = "force-dynamic";
 
+import { ThemeProvider } from "@/components/theme-providers";
+
 export default async function AdminLayout({
   children,
 }: {
@@ -34,43 +36,88 @@ export default async function AdminLayout({
     redirect("/dashboard");
   }
 
+  // return (
+  //   <TooltipProvider>
+  //     <SidebarProvider>
+  //       {/* ✅ PASS USER HERE */}
+  //       <AdminSidebar user={user} />
+
+  //       <SidebarInset>
+  //         {/* HEADER */}
+  //         <header className="flex h-16 items-center gap-2 border-b">
+  //           <div className="flex items-center gap-2 px-4">
+  //             <SidebarTrigger className="-ml-1" />
+
+  //             <Separator orientation="vertical" className="mr-2 h-4" />
+
+  //             <Breadcrumb>
+  //               <BreadcrumbList>
+  //                 <BreadcrumbItem>
+  //                   <BreadcrumbLink href="/admin">
+  //                     Welcome Admin {user.firstName ?? "System"}
+  //                   </BreadcrumbLink>
+  //                 </BreadcrumbItem>
+  //               </BreadcrumbList>
+  //             </Breadcrumb>
+  //           </div>
+  //           <div className="flex items-center gap-2 px-4">
+  //             <ThemeToggle />
+  //           </div>
+  //         </header>
+
+  //         {/* CONTENT */}
+  //         <div className="flex flex-1 flex-col p-4">
+  //           {children}
+
+  //           <Toaster richColors position="top-right" />
+  //         </div>
+  //       </SidebarInset>
+  //     </SidebarProvider>
+  //   </TooltipProvider>
+  // );
+
   return (
-    <TooltipProvider>
-      <SidebarProvider>
-        {/* ✅ PASS USER HERE */}
-        <AdminSidebar user={user} />
+    <ThemeProvider
+      attribute="class"
+      defaultTheme="system"
+      enableSystem
+      disableTransitionOnChange
+    >
+      <TooltipProvider>
+        <SidebarProvider>
+          <AdminSidebar user={user} />
 
-        <SidebarInset>
-          {/* HEADER */}
-          <header className="flex h-16 items-center gap-2 border-b">
-            <div className="flex items-center gap-2 px-4">
-              <SidebarTrigger className="-ml-1" />
+          <SidebarInset>
+            <header className="flex h-16 items-center gap-2 border-b">
+              <div className="flex items-center gap-2 px-4">
+                <SidebarTrigger className="-ml-1" />
 
-              <Separator orientation="vertical" className="mr-2 h-4" />
+                <Separator orientation="vertical" className="mr-2 h-4" />
 
-              <Breadcrumb>
-                <BreadcrumbList>
-                  <BreadcrumbItem>
-                    <BreadcrumbLink href="/admin">
-                      Welcome Admin {user.firstName ?? "System"}
-                    </BreadcrumbLink>
-                  </BreadcrumbItem>
-                </BreadcrumbList>
-              </Breadcrumb>
+                <Breadcrumb>
+                  <BreadcrumbList>
+                    <BreadcrumbItem>
+                      <BreadcrumbLink href="/admin">
+                        Welcome Admin {user.firstName ?? "System"}
+                      </BreadcrumbLink>
+                    </BreadcrumbItem>
+                  </BreadcrumbList>
+                </Breadcrumb>
+              </div>
+
+              <div className="flex items-center gap-2 px-4">
+                <ThemeToggle />
+              </div>
+            </header>
+
+            <div className="flex flex-1 flex-col p-4">
+              {children}
+
+              <Toaster richColors position="top-right" />
             </div>
-            <div className="flex items-center gap-2 px-4">
-              <ThemeToggle />
-            </div>
-          </header>
-
-          {/* CONTENT */}
-          <div className="flex flex-1 flex-col p-4">
-            {children}
-
-            <Toaster richColors position="top-right" />
-          </div>
-        </SidebarInset>
-      </SidebarProvider>
-    </TooltipProvider>
+          </SidebarInset>
+        </SidebarProvider>
+      </TooltipProvider>
+    </ThemeProvider>
   );
 }
