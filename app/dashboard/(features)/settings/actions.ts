@@ -34,11 +34,39 @@ export async function updateProfile(formData: FormData) {
   }
 }
 
+// // PASSWORD UPDATE
+// export async function updatePassword(password: string) {
+//   try {
+//     const user = await getCurrentUser();
+//     if (!user) return { success: false, message: "Unauthorized" };
+
+//     const hashed = await hash(password, 10);
+
+//     await prisma.user.update({
+//       where: { id: user.id },
+//       data: { password: hashed },
+//     });
+
+//     revalidatePath("/dashboard");
+
+//     return { success: true, message: "Password updated successfully" };
+//   } catch {
+//     return { success: false, message: "Failed to update password" };
+//   }
+// }
+
 // PASSWORD UPDATE
 export async function updatePassword(password: string) {
   try {
     const user = await getCurrentUser();
     if (!user) return { success: false, message: "Unauthorized" };
+
+    if (password.trim().length < 6) {
+      return {
+        success: false,
+        message: "Password must be at least 6 characters long.",
+      };
+    }
 
     const hashed = await hash(password, 10);
 
