@@ -53,19 +53,18 @@ export default function NotificationDropdown({
   return (
     <DropdownMenu open={open} onOpenChange={setOpen}>
       <DropdownMenuTrigger asChild>{children}</DropdownMenuTrigger>
-
       <DropdownMenuContent
         align="end"
         sideOffset={8}
         className="
-          w-[360px]
-          sm:w-[390px]
-          md:w-[410px]
-          max-w-[95vw]
-          overflow-hidden
-          rounded-xl
-          p-0
-        "
+    w-[320px]
+    sm:w-[360px]
+    md:w-[410px]
+    max-w-[calc(100vw-1rem)]
+    overflow-hidden
+    rounded-xl
+    p-0
+  "
       >
         <div className="border-b px-4 py-3">
           <h3 className="text-sm font-semibold">Notifications</h3>
