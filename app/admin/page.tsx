@@ -144,7 +144,7 @@ export default async function AdminPage() {
                 <TableHead>Business</TableHead>
                 <TableHead>Owner</TableHead>
                 <TableHead>Email</TableHead>
-                <TableHead>Status</TableHead>
+                <TableHead>Account</TableHead>
                 {/* <TableHead className="text-right">Action</TableHead> */}
               </TableRow>
             </TableHeader>
