@@ -54,7 +54,7 @@ export default function NotificationDropdown({
     <DropdownMenu open={open} onOpenChange={setOpen}>
       <DropdownMenuTrigger asChild>{children}</DropdownMenuTrigger>
 
-      {/* <DropdownMenuContent
+      <DropdownMenuContent
         align="end"
         sideOffset={8}
         className="
@@ -66,22 +66,6 @@ export default function NotificationDropdown({
           rounded-xl
           p-0
         "
-      > */}
-      <DropdownMenuContent
-        align="end"
-        sideOffset={8}
-        className="
-    w-[360px]
-    sm:w-[390px]
-    md:w-[410px]
-    max-w-[calc(100vw-2rem)]
-    overflow-hidden
-    rounded-xl
-    p-0
-
-    data-[side=bottom]:translate-x-1/2
-    sm:data-[side=bottom]:translate-x-0
-  "
       >
         <div className="border-b px-4 py-3">
           <h3 className="text-sm font-semibold">Notifications</h3>
