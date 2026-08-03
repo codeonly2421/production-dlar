@@ -14,6 +14,7 @@ type IncomeStatementProps = {
   totalPurchases: number;
   totalExpenses: number;
   totalPayroll: number;
+  totalTax: number;
 };
 
 type SalesMode = "overall" | "with" | "without";
@@ -25,6 +26,7 @@ export default function IncomeStatement({
   totalPurchases,
   totalExpenses,
   totalPayroll,
+  totalTax,
 }: IncomeStatementProps) {
   const [mode, setMode] = useState<SalesMode>("overall");
 
@@ -36,14 +38,13 @@ export default function IncomeStatement({
         : totalSales;
 
   const netIncome =
-    selectedSales - totalPurchases - totalExpenses - totalPayroll;
+    selectedSales - totalPurchases - totalExpenses - totalPayroll - totalTax;
 
   return (
     <Card>
       <CardHeader>
         <CardTitle>Income Statement</CardTitle>
 
-        {/* CLEAN TABS */}
         <Tabs
           value={mode}
           onValueChange={(v) => setMode(v as SalesMode)}
@@ -58,7 +59,6 @@ export default function IncomeStatement({
       </CardHeader>
 
       <CardContent className="space-y-3">
-        {/* SALES */}
         <div className="flex justify-between font-medium">
           <span>Sales</span>
           <span>{formatCurrency(selectedSales)}</span>
@@ -66,7 +66,6 @@ export default function IncomeStatement({
 
         <Separator />
 
-        {/* EXPENSES */}
         <div className="flex justify-between">
           <span>Purchases</span>
           <span>-{formatCurrency(totalPurchases)}</span>
@@ -82,9 +81,13 @@ export default function IncomeStatement({
           <span>-{formatCurrency(totalPayroll)}</span>
         </div>
 
+        <div className="flex justify-between">
+          <span>Taxes</span>
+          <span>-{formatCurrency(totalTax)}</span>
+        </div>
+
         <Separator />
 
-        {/* NET INCOME */}
         <div className="flex justify-between font-bold text-lg">
           <span>Net Income</span>
           <span>{formatCurrency(netIncome)}</span>

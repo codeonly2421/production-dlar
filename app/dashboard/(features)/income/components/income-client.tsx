@@ -14,9 +14,7 @@ export default function IncomeClient({
   return (
     <div className="space-y-6">
       <IncomeFilters />
-
       <IncomeSummaryCards {...income} />
-
       <IncomeStatement {...income} />
 
       <IncomeBreakdown
@@ -25,6 +23,7 @@ export default function IncomeClient({
         totalPurchases={income.totalPurchases}
         totalExpenses={income.totalExpenses}
         totalPayroll={income.totalPayroll}
+        totalTaxes={income.totalTaxes}
       />
     </div>
   );

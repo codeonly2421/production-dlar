@@ -32,6 +32,7 @@ export default async function Page({ params, searchParams }: Props) {
       purchases: true,
       expenses: true,
       payrolls: true,
+      taxes: true,
     },
   });
 
@@ -80,8 +81,14 @@ export default async function Page({ params, searchParams }: Props) {
     .filter((item) => filterByDate(item.date))
     .reduce((sum, item) => sum + Number(item.netPay), 0);
 
+  /* TAX */
+  const totalTax = user.taxes
+    .filter((tax) => filterByDate(tax.date))
+    .reduce((sum, tax) => sum + Number(tax.amount), 0);
+
   /* NET */
-  const netIncome = totalSales - totalPurchases - totalExpenses - totalPayroll;
+  const netIncome =
+    totalSales - totalPurchases - totalExpenses - totalPayroll - totalTax;
 
   return (
     <div className="space-y-6 p-6">
@@ -103,6 +110,7 @@ export default async function Page({ params, searchParams }: Props) {
         totalPurchases={totalPurchases}
         totalExpenses={totalExpenses}
         totalPayroll={totalPayroll}
+        totalTax={totalTax}
         netIncome={netIncome}
       />
 
@@ -114,6 +122,7 @@ export default async function Page({ params, searchParams }: Props) {
         totalPurchases={totalPurchases}
         totalExpenses={totalExpenses}
         totalPayroll={totalPayroll}
+        totalTax={totalTax}
       />
     </div>
   );

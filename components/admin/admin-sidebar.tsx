@@ -31,6 +31,7 @@ import {
   ChevronsUpDownIcon,
   MessageSquare,
   Megaphone,
+  Receipt,
 } from "lucide-react";
 
 import {
@@ -121,6 +122,11 @@ const data = {
       title: "Uploads",
       url: "/admin/uploads",
       icon: <Upload />,
+    },
+    {
+      title: "Taxes",
+      url: "/admin/taxes",
+      icon: <Receipt />,
     },
   ],
 

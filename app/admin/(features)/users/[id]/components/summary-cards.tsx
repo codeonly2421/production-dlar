@@ -8,6 +8,7 @@ type SummaryCardsProps = {
   totalPurchases: number;
   totalExpenses: number;
   totalPayroll: number;
+  totalTax: number;
   netIncome: number;
 };
 
@@ -18,6 +19,7 @@ export default function SummaryCards({
   totalPurchases,
   totalExpenses,
   totalPayroll,
+  totalTax,
   netIncome,
 }: SummaryCardsProps) {
   return (
@@ -77,7 +79,15 @@ export default function SummaryCards({
         <CardContent>{formatCurrency(totalPayroll)}</CardContent>
       </Card>
 
-      {/* 6. NET INCOME */}
+      {/* 6. TAX */}
+      <Card>
+        <CardHeader>
+          <CardTitle>Tax</CardTitle>
+        </CardHeader>
+        <CardContent>{formatCurrency(totalTax)}</CardContent>
+      </Card>
+
+      {/* 7. NET INCOME */}
       <Card>
         <CardHeader>
           <CardTitle>Net Income</CardTitle>
